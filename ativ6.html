@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ativ6</title>
+</head>
+<body>
+    <script>
+        var valor = Number(prompt("Digite o valor da compra:"));
+        if (valor >= 100) {
+            var desconto = valor * 0.10;
+            var valorFinal = valor - desconto;
+            alert("Valor final com desconto: R$" + valorFinal);
+        } else {
+            alert("Nenhum desconto aplicado.");
+        }
+    </script>
+</body>
+</html>
